@@ -8,7 +8,7 @@
   //   visitor's email app with the quote pre-filled to this address.
   // ------------------------------------------------------------------
   const FORM_ENDPOINT = "";
-  const QUOTE_EMAIL = "";
+  const QUOTE_EMAIL = "joe.kipnusu@elgonfreight.com";
   const PHONE = "515-447-8262";
 
   document.getElementById("year").textContent = new Date().getFullYear();

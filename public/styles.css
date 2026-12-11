@@ -274,7 +274,7 @@ legend { font-family: var(--font-head); font-weight: 700; font-size: 1.05rem; le
 .contact-card div { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.1); }
 .contact-card div:last-child { border-bottom: 0; }
 .contact-card dt { color: #9FB3C2; font-size: .92rem; }
-.contact-card dd { margin: 0; font-weight: 600; text-align: right; }
+.contact-card dd { margin: 0; font-weight: 600; text-align: right; overflow-wrap: anywhere; }
 .contact-card a { color: var(--cyan); text-decoration: none; }
 @media (max-width: 860px) { .contact { grid-template-columns: 1fr; gap: 28px; } }
 
