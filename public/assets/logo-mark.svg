@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ELGON Freight">
+  <!-- Mountain (Mt. Elgon) -->
+  <path d="M4 52 L24 16 L32 28 L38 20 L60 52 Z" fill="#0E2433"/>
+  <!-- Snow cap -->
+  <path d="M24 16 L30.5 27.7 L27 25 L24 29 L20.6 22.1 Z" fill="#F7F5F0"/>
+  <!-- Highway sweeping through -->
+  <path d="M6 58 C 22 52, 30 46, 46 42 L 60 40" fill="none" stroke="#6FD3E0" stroke-width="6" stroke-linecap="round"/>
+  <path d="M14 54.6 L20 52.4 M28 49 L34 46.6 M42 43.4 L48 42" stroke="#0E2433" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
