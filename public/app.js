@@ -46,7 +46,7 @@
     ["UT", "CO", "NE", "MO", "KY", "WV", "VA"],
     ["AZ", "NM", "KS", "AR", "TN", "NC", "SC"],
   ];
-  const core = new Set(["IA","IL","MN","WI","MI","MO","KS","NE","SD","ND","CO","KY","OH"]);
+  const core = new Set(["IA","IL","MN","WI","MI","MO","KS","NE","SD","ND","CO","KY","OH","IN","AR"]);
   const tilemap = document.getElementById("tilemap");
   if (tilemap) {
     grid.flat().forEach((st) => {
